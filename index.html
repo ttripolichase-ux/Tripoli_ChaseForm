@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TripoliChase – Registration</title>
+<style>
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background: #fff; color: #000; margin: 0; padding: 0; }
+  header { text-align: center; padding: 50px 20px; background: #f2f2f2; }
+  header h1 { font-size: 2.5em; margin-bottom: 10px; font-weight: bold; }
+  header p { font-size: 1.2em; max-width: 800px; margin: 0 auto; line-height: 1.6; }
+  main { display: flex; justify-content: center; padding: 40px 20px; }
+  form { width: 100%; max-width: 800px; background: #ffffff; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+  section { display: none; }
+  section.active { display: block; }
+  h2 { font-size: 1.5em; margin-bottom: 10px; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+  label { display: block; margin-top: 20px; font-weight: bold; font-size: 1em; }
+  input[type="text"], input[type="email"], input[type="tel"], input[type="number"], textarea { width: 100%; padding: 12px; margin-top: 5px; border-radius: 8px; border: 1px solid #ccc; font-size: 1em; }
+  textarea { resize: vertical; min-height: 80px; }
+  .button-container { margin-top: 30px; display: flex; justify-content: space-between; }
+  button { padding: 15px 25px; font-size: 1.1em; font-weight: bold; border: none; border-radius: 8px; cursor: pointer; }
+  button.next { background-color: #000; color: #fff; }
+  button.prev { background-color: #e0e0e0; color: #000; }
+  .checkbox { margin-top: 20px; }
+  @media(max-width:768px){ main { padding: 20px; } form { padding: 20px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>TripoliChase – Registration</h1>
+  <p>
+    Race across Tripoli in teams of 5, solving clues and challenges to find X, the final checkpoint! 
+    The first team to reach X wins $250, while the 2nd and 3rd teams win vouchers. 
+    Fun, competitive, and full of surprises—limited spots, register your team now!
+  </p>
+</header>
+
+<main>
+  <form id="tripoliForm">
+
+    <!-- Page 1: Team Name -->
+    <section class="active">
+      <h2>Team Name</h2>
+      <label>Enter your team name *</label>
+      <input type="text" name="teamName" required>
+      <div class="button-container">
+        <span></span>
+        <button type="button" class="next">Next</button>
+      </div>
+    </section>
+
+    <!-- Pages 2-6: Players 1-5 -->
+    <section>
+      <h2>Player 1</h2>
+      <label>First Name *</label><input type="text" name="player1FirstName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Last Name *</label><input type="text" name="player1LastName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Phone Number (+961) *</label><input type="tel" name="player1Phone" required pattern="\+961[0-9]{6,10}" placeholder="+961xxxxxxxx" title="Enter numbers only">
+      <label>Email *</label><input type="email" name="player1Email" required>
+      <label>Age *</label><input type="number" name="player1Age" required min="1">
+      <div class="button-container">
+        <button type="button" class="prev">Previous</button>
+        <button type="button" class="next">Next</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Player 2</h2>
+      <label>First Name *</label><input type="text" name="player2FirstName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Last Name *</label><input type="text" name="player2LastName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Phone Number (+961) *</label><input type="tel" name="player2Phone" required pattern="\+961[0-9]{6,10}" placeholder="+961xxxxxxxx" title="Enter numbers only">
+      <label>Email *</label><input type="email" name="player2Email" required>
+      <label>Age *</label><input type="number" name="player2Age" required min="1">
+      <div class="button-container">
+        <button type="button" class="prev">Previous</button>
+        <button type="button" class="next">Next</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Player 3</h2>
+      <label>First Name *</label><input type="text" name="player3FirstName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Last Name *</label><input type="text" name="player3LastName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Phone Number (+961) *</label><input type="tel" name="player3Phone" required pattern="\+961[0-9]{6,10}" placeholder="+961xxxxxxxx" title="Enter numbers only">
+      <label>Email *</label><input type="email" name="player3Email" required>
+      <label>Age *</label><input type="number" name="player3Age" required min="1">
+      <div class="button-container">
+        <button type="button" class="prev">Previous</button>
+        <button type="button" class="next">Next</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Player 4</h2>
+      <label>First Name *</label><input type="text" name="player4FirstName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Last Name *</label><input type="text" name="player4LastName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Phone Number (+961) *</label><input type="tel" name="player4Phone" required pattern="\+961[0-9]{6,10}" placeholder="+961xxxxxxxx" title="Enter numbers only">
+      <label>Email *</label><input type="email" name="player4Email" required>
+      <label>Age *</label><input type="number" name="player4Age" required min="1">
+      <div class="button-container">
+        <button type="button" class="prev">Previous</button>
+        <button type="button" class="next">Next</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Player 5</h2>
+      <label>First Name *</label><input type="text" name="player5FirstName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Last Name *</label><input type="text" name="player5LastName" required pattern="[A-Za-z\s]+" title="Letters only">
+      <label>Phone Number (+961) *</label><input type="tel" name="player5Phone" required pattern="\+961[0-9]{6,10}" placeholder="+961xxxxxxxx" title="Enter numbers only">
+      <label>Email *</label><input type="email" name="player5Email" required>
+      <label>Age *</label><input type="number" name="player5Age" required min="1">
+      <div class="button-container">
+        <button type="button" class="prev">Previous</button>
+        <button type="button" class="next">Next</button>
+      </div>
+    </section>
+
+    <!-- Page 7: Optional Question -->
+    <section>
+      <h2>Optional Question</h2>
+      <label>Ask us a question</label>
+      <textarea name="optionalQuestion" placeholder="Optional"></textarea>
+      <div class="button-container">
+        <button type="button" class="prev">Previous</button>
+        <button type="button" class="next">Next</button>
+      </div>
+    </section>
+
+    <!-- Page 8: Payment Instructions -->
+    <section>
+      <h2>Payment Instructions</h2>
+      <p>
+        Payment is done via <strong>Whish Money</strong>:<br>
+        Amount: $15 per person (or $75 per team of 5)<br>
+        Whish Number: 30740769-03<br>
+        Phone Number: 96176454403<br>
+        Name: Jude El Hallab<br><br>
+        After completing the payment, you will be contacted via WhatsApp to confirm your registration. Please keep a screenshot of the payment ready when contacted.
+      </p>
+      <div class="checkbox">
+        <input type="checkbox" name="paymentConfirmed" required> I understand that my registration will only be confirmed after payment via Whish Money and WhatsApp confirmation.
+      </div>
+      <div class="button-container">
+        <button type="button" class="prev">Previous</button>
+        <button type="submit">Submit Registration</button>
+      </div>
+    </section>
+
+  </form>
+</main>
+
+<script>
+const sections = document.querySelectorAll('form section');
+let current = 0;
+function showSection(index) {
+  sections.forEach((s,i) => s.classList.toggle('active', i === index));
+}
+document.querySelectorAll('.next').forEach(btn => {
+  btn.addEventListener('click', () => {
+    if(current < sections.length - 1){
+      current++;
+      showSection(current);
+    }
+  });
+});
+document.querySelectorAll('.prev').forEach(btn => {
+  btn.addEventListener('click', () => {
+    if(current > 0){
+      current--;
+      showSection(current);
+    }
+  });
+});
+
+// Submission to Google Apps Script
+document.getElementById('tripoliForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const form = e.target;
+  const data = new FormData(form);
+  fetch('YOUR_SCRIPT_URL_HERE', { method: 'POST', body: data })
+    .then(response => response.text())
+    .then(res => {
+      if(res === 'success'){
+        alert("Thanks for registering for TripoliChase!\nYour registration is pending confirmation. Once payment is verified via Whish Money, we’ll contact your team on WhatsApp.");
+        form.reset();
+        current = 0;
+        showSection(current);
+      } else {
+        alert("Something went wrong. Please try again.");
+      }
+    })
+    .catch(err => alert("Error: " + err));
+});
+</script>
+
+</body>
+</html>
